@@ -4,17 +4,13 @@ Un site de jeux gratuits, variés et sans publicité, entièrement en français.
 
 ## Jeux
 
-- **Les paires** — mémoire en solo.
-- **Morpion** — duel à deux sur le même écran.
-- **Réflexe éclair** — teste ta vitesse de réaction.
-- **Nombre mystère** — devine un nombre entre 1 et 100.
-- **Pierre-feuille-ciseaux** — défie l’ordinateur.
-- **Petit quiz** — cinq questions de culture générale.
+- Les paires
+- Morpion
+- Réflexe éclair
+- Nombre mystère
+- Pierre-feuille-ciseaux
+- Petit quiz
 
-## Lancer le site
+## Utilisation
 
-Ouvre `index.html` dans un navigateur récent. Le site est autonome : HTML, CSS et JavaScript sont réunis dans ce fichier et ne chargent aucun service tiers.
-
-## Gratuit et sans pub
-
-Aucune publicité, inscription, fonctionnalité payante ou collecte de données n’est intégrée au site.
+Ouvre `index.html` dans un navigateur récent. Le site peut aussi être publié avec GitHub Pages.
